@@ -1,0 +1,15 @@
+angular.json - Angular project configuration.
+
+package.json - Project dependencies and scripts.
+
+tsconfig.json - TypeScript compiler configuration.
+
+tsconfig.app.json - TypeScript configuration for the application.
+
+main.ts - Application entry point.
+
+app.config.ts (or app.module.ts) - Application configuration.
+
+app.component.ts - Root component.
+
+index.html - Main HTML page loaded by the browser.

@@ -1,0 +1,47 @@
+<div class="card shadow mb-3">
+
+    <div class="card-body">
+
+        <h4>{{course.name}}</h4>
+
+        <p>
+            <b>Course Code :</b>
+            {{course.code}}
+        </p>
+
+        <p>
+            <b>Credits :</b>
+            {{course.credits}}
+        </p>
+
+        <p>
+
+            <span
+            class="badge"
+
+            [ngClass]="{
+
+            'bg-success':course.gradeStatus=='passed',
+
+            'bg-warning':course.gradeStatus=='pending',
+
+            'bg-danger':course.gradeStatus=='failed'
+
+            }">
+
+            {{course.gradeStatus}}
+
+            </span>
+
+        </p>
+
+        <button
+        class="btn btn-primary">
+
+        Enroll
+
+        </button>
+
+    </div>
+
+</div>

@@ -1,0 +1,38 @@
+<div class="container mt-4">
+
+<h2>Reactive Enrollment</h2>
+
+<form [formGroup]="form" (ngSubmit)="save()">
+
+<input
+class="form-control mb-3"
+placeholder="Name"
+formControlName="name">
+
+<input
+class="form-control mb-3"
+placeholder="Email"
+formControlName="email">
+
+<select
+class="form-control mb-3"
+formControlName="course">
+
+<option value="">Choose Course</option>
+<option>Angular</option>
+<option>Java</option>
+<option>Spring Boot</option>
+
+</select>
+
+<button
+class="btn btn-success"
+[disabled]="form.invalid">
+
+Submit
+
+</button>
+
+</form>
+
+</div>

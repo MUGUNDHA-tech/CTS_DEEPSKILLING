@@ -1,0 +1,26 @@
+<div class="container mt-4">
+
+<h2 class="mb-4">
+
+Available Courses
+
+</h2>
+
+<div class="row">
+
+<div
+class="col-md-4"
+
+*ngFor="let c of courses">
+
+<app-course-card
+
+[course]="c">
+
+</app-course-card>
+
+</div>
+
+</div>
+
+</div>
